@@ -1,0 +1,39 @@
+ • Building package gnosis (from https://git.thanosapollo.org/gnosis)...
+Updating /mnt/store/melpa/working/gnosis/
+Checking out 62193075aa38cd64fc812b6208e6fffb2a207e5f
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/gnosis/
+  to /tmp/gnosis-OVWRRc/gnosis-20260406.150
+    gnosis-algorithm.el -> gnosis-algorithm.el
+    gnosis-anki.el -> gnosis-anki.el
+    gnosis-dashboard.el -> gnosis-dashboard.el
+    gnosis-export-import.el -> gnosis-export-import.el
+    gnosis-journal.el -> gnosis-journal.el
+    gnosis-monkeytype.el -> gnosis-monkeytype.el
+    gnosis-nodes.el -> gnosis-nodes.el
+    gnosis-org.el -> gnosis-org.el
+    gnosis-review.el -> gnosis-review.el
+    gnosis-sqlite.el -> gnosis-sqlite.el
+    gnosis-tl.el -> gnosis-tl.el
+    gnosis-utils.el -> gnosis-utils.el
+    gnosis.el -> gnosis.el
+Created gnosis-20260406.150.tar containing:
+  gnosis-20260406.150/
+  gnosis-20260406.150/gnosis-algorithm.el
+  gnosis-20260406.150/gnosis-anki.el
+  gnosis-20260406.150/gnosis-dashboard.el
+  gnosis-20260406.150/gnosis-export-import.el
+  gnosis-20260406.150/gnosis-journal.el
+  gnosis-20260406.150/gnosis-monkeytype.el
+  gnosis-20260406.150/gnosis-nodes.el
+  gnosis-20260406.150/gnosis-org.el
+  gnosis-20260406.150/gnosis-pkg.el
+  gnosis-20260406.150/gnosis-review.el
+  gnosis-20260406.150/gnosis-sqlite.el
+  gnosis-20260406.150/gnosis-tl.el
+  gnosis-20260406.150/gnosis-utils.el
+  gnosis-20260406.150/gnosis.el
+ ✓ Success:
+  2026-04-16T23:02:46+0000  gnosis-20260406.150.entry
+  2026-04-16T23:02:46+0000  gnosis-20260406.150.tar
+Built gnosis in 30.218s, finished at 2026-04-16T23:02:47+0000

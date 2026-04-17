@@ -1,0 +1,15 @@
+ • Building package imenus (from github:alezost/imenus.el)...
+Updating /mnt/store/melpa/working/imenus/
+Checking out 90200f5f22377903b405082eabe185447968f3e2
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/imenus/
+  to /tmp/imenus-j3SHt3/imenus-20200730.855
+    imenus.el -> imenus.el
+Created imenus-20200730.855.tar containing:
+  imenus-20200730.855/
+  imenus-20200730.855/imenus-pkg.el
+  imenus-20200730.855/imenus.el
+ ✓ Success:
+  2026-04-16T23:10:13+0000  imenus-20200730.855.entry
+  2026-04-16T23:10:13+0000  imenus-20200730.855.tar
+Built imenus in 6.585s, finished at 2026-04-16T23:10:15+0000

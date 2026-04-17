@@ -1,0 +1,15 @@
+ • Building package consult-gh-with-pr-review (from github:armindarvish/consult-gh)...
+Updating /mnt/store/melpa/working/consult-gh-with-pr-review/
+Checking out 2b625a0331c9a92c67fef8ea2e694b28d5006421
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/consult-gh-with-pr-review/
+  to /tmp/consult-gh-with-pr-review-3h5Reu/consult-gh-with-pr-review-20250906.1805
+    consult-gh-with-pr-review.el -> consult-gh-with-pr-review.el
+Created consult-gh-with-pr-review-20250906.1805.tar containing:
+  consult-gh-with-pr-review-20250906.1805/
+  consult-gh-with-pr-review-20250906.1805/consult-gh-with-pr-review-pkg.el
+  consult-gh-with-pr-review-20250906.1805/consult-gh-with-pr-review.el
+ ✓ Success:
+  2026-04-17T01:35:16+0000  consult-gh-with-pr-review-20250906.1805.entry
+  2026-04-17T01:35:16+0000  consult-gh-with-pr-review-20250906.1805.tar
+Built consult-gh-with-pr-review in 4.213s, finished at 2026-04-17T01:35:18+0000

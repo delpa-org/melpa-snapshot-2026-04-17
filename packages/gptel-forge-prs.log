@@ -1,0 +1,15 @@
+ • Building package gptel-forge-prs (from github:ArthurHeymans/gptel-forge-prs)...
+Updating /mnt/store/melpa/working/gptel-forge-prs/
+Checking out aed2bbd21a359770a7739f18f34837ec8d0add24
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/gptel-forge-prs/
+  to /tmp/gptel-forge-prs-bZRoxE/gptel-forge-prs-20260318.1114
+    gptel-forge-prs.el -> gptel-forge-prs.el
+Created gptel-forge-prs-20260318.1114.tar containing:
+  gptel-forge-prs-20260318.1114/
+  gptel-forge-prs-20260318.1114/gptel-forge-prs-pkg.el
+  gptel-forge-prs-20260318.1114/gptel-forge-prs.el
+ ✓ Success:
+  2026-04-16T23:03:34+0000  gptel-forge-prs-20260318.1114.entry
+  2026-04-16T23:03:34+0000  gptel-forge-prs-20260318.1114.tar
+Built gptel-forge-prs in 3.500s, finished at 2026-04-16T23:03:35+0000

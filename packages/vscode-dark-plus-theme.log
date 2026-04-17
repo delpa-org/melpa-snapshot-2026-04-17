@@ -1,0 +1,15 @@
+ • Building package vscode-dark-plus-theme (from github:ianyepan/vscode-dark-plus-emacs-theme)...
+Updating /mnt/store/melpa/working/vscode-dark-plus-theme/
+Checking out 37f16729ee196dbfc533b02adea3d2129bdd8585
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/vscode-dark-plus-theme/
+  to /tmp/vscode-dark-plus-theme-1dGdq6/vscode-dark-plus-theme-20260219.434
+    vscode-dark-plus-theme.el -> vscode-dark-plus-theme.el
+Created vscode-dark-plus-theme-20260219.434.tar containing:
+  vscode-dark-plus-theme-20260219.434/
+  vscode-dark-plus-theme-20260219.434/vscode-dark-plus-theme-pkg.el
+  vscode-dark-plus-theme-20260219.434/vscode-dark-plus-theme.el
+ ✓ Success:
+  2026-04-16T23:57:22+0000  vscode-dark-plus-theme-20260219.434.entry
+  2026-04-16T23:57:22+0000  vscode-dark-plus-theme-20260219.434.tar
+Built vscode-dark-plus-theme in 3.686s, finished at 2026-04-16T23:57:23+0000

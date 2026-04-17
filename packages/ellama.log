@@ -1,0 +1,37 @@
+ • Building package ellama (from github:s-kostyaev/ellama)...
+Updating /mnt/store/melpa/working/ellama/
+Checking out de68b25318a1eef629f4aad677dc7dd6fe446c2e
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/ellama/
+  to /tmp/ellama-Jui6eX/ellama-20260410.54
+    ellama-blueprint.el -> ellama-blueprint.el
+    ellama-community-prompts.el -> ellama-community-prompts.el
+    ellama-context.el -> ellama-context.el
+    ellama-manual.el -> ellama-manual.el
+    ellama-skills.el -> ellama-skills.el
+    ellama-tools-dlp.el -> ellama-tools-dlp.el
+    ellama-tools.el -> ellama-tools.el
+    ellama-transient.el -> ellama-transient.el
+    ellama.el -> ellama.el
+    ellama.info -> ellama.info
+    doclicense.texi -> doclicense.texi
+Generating doclicense.info
+Created ellama-20260410.54.tar containing:
+  ellama-20260410.54/
+  ellama-20260410.54/dir
+  ellama-20260410.54/doclicense.info
+  ellama-20260410.54/ellama-blueprint.el
+  ellama-20260410.54/ellama-community-prompts.el
+  ellama-20260410.54/ellama-context.el
+  ellama-20260410.54/ellama-manual.el
+  ellama-20260410.54/ellama-pkg.el
+  ellama-20260410.54/ellama-skills.el
+  ellama-20260410.54/ellama-tools-dlp.el
+  ellama-20260410.54/ellama-tools.el
+  ellama-20260410.54/ellama-transient.el
+  ellama-20260410.54/ellama.el
+  ellama-20260410.54/ellama.info
+ ✓ Success:
+  2026-04-17T01:44:28+0000  ellama-20260410.54.entry
+  2026-04-17T01:44:28+0000  ellama-20260410.54.tar
+Built ellama in 6.801s, finished at 2026-04-17T01:44:29+0000

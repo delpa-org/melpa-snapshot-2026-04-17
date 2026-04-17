@@ -1,0 +1,38 @@
+ • Building package ghostel (from github:dakra/ghostel)...
+Updating /mnt/store/melpa/working/ghostel/
+Checking out 305eacdd1b360da860676cf2ad8cc1fb46e763b6
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/ghostel/
+  to /tmp/ghostel-o1GigM/ghostel-20260417.103
+    evil-ghostel.el -> evil-ghostel.el
+    ghostel-compile.el -> ghostel-compile.el
+    ghostel-debug.el -> ghostel-debug.el
+    ghostel-evil.el -> ghostel-evil.el
+    ghostel.el -> ghostel.el
+    etc => etc
+Created ghostel-20260417.103.tar containing:
+  ghostel-20260417.103/
+  ghostel-20260417.103/etc/
+  ghostel-20260417.103/etc/ghostel.bash
+  ghostel-20260417.103/etc/ghostel.fish
+  ghostel-20260417.103/etc/ghostel.zsh
+  ghostel-20260417.103/etc/shell-integration/
+  ghostel-20260417.103/etc/shell-integration/bash/
+  ghostel-20260417.103/etc/shell-integration/bash/ghostel-inject.bash
+  ghostel-20260417.103/etc/shell-integration/fish/
+  ghostel-20260417.103/etc/shell-integration/fish/vendor_conf.d/
+  ghostel-20260417.103/etc/shell-integration/fish/vendor_conf.d/ghostel-integration.fish
+  ghostel-20260417.103/etc/shell-integration/zsh/
+  ghostel-20260417.103/etc/shell-integration/zsh/.zshenv
+  ghostel-20260417.103/evil-ghostel.el
+  ghostel-20260417.103/ghostel-compile.el
+  ghostel-20260417.103/ghostel-debug.el
+  ghostel-20260417.103/ghostel-evil.el
+  ghostel-20260417.103/ghostel-pkg.el
+  ghostel-20260417.103/ghostel.el
+ ✓ Success:
+  2026-04-16T23:01:13+0000  ghostel-20260416.1522.entry
+  2026-04-16T23:01:13+0000  ghostel-20260416.1522.tar
+  2026-04-17T01:55:34+0000  ghostel-20260417.103.entry
+  2026-04-17T01:55:34+0000  ghostel-20260417.103.tar
+Built ghostel in 5.699s, finished at 2026-04-17T01:55:36+0000

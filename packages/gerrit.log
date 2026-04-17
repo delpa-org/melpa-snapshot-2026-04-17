@@ -1,0 +1,17 @@
+ • Building package gerrit (from github:twmr/gerrit.el)...
+Updating /mnt/store/melpa/working/gerrit/
+Checking out 317599943495da561a508b31e83ae55c800e5a52
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/gerrit/
+  to /tmp/gerrit-tjwPKv/gerrit-20260208.922
+    gerrit-rest.el -> gerrit-rest.el
+    gerrit.el -> gerrit.el
+Created gerrit-20260208.922.tar containing:
+  gerrit-20260208.922/
+  gerrit-20260208.922/gerrit-pkg.el
+  gerrit-20260208.922/gerrit-rest.el
+  gerrit-20260208.922/gerrit.el
+ ✓ Success:
+  2026-04-17T01:55:25+0000  gerrit-20260208.922.entry
+  2026-04-17T01:55:25+0000  gerrit-20260208.922.tar
+Built gerrit in 3.595s, finished at 2026-04-17T01:55:26+0000

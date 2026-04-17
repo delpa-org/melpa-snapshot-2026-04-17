@@ -1,0 +1,15 @@
+ • Building package pushover (from https://git.flintfam.org/swf-projects/emacs-pushover.git)...
+Updating /mnt/store/melpa/working/pushover/
+Checking out bbe3ac8df3c532a72da4552615af960b8a577588
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/pushover/
+  to /tmp/pushover-VH9MnL/pushover-20170818.2103
+    pushover.el -> pushover.el
+Created pushover-20170818.2103.tar containing:
+  pushover-20170818.2103/
+  pushover-20170818.2103/pushover-pkg.el
+  pushover-20170818.2103/pushover.el
+ ✓ Success:
+  2026-04-16T23:39:03+0000  pushover-20170818.2103.entry
+  2026-04-16T23:39:02+0000  pushover-20170818.2103.tar
+Built pushover in 6.215s, finished at 2026-04-16T23:39:05+0000

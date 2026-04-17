@@ -1,0 +1,25 @@
+ • Building package fsharp-ts-mode (from github:bbatsov/fsharp-ts-mode)...
+Updating /mnt/store/melpa/working/fsharp-ts-mode/
+Checking out 8cb228fcb84174ee6e926f1912076fe87e3d12dd
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/fsharp-ts-mode/
+  to /tmp/fsharp-ts-mode-9k5ayX/fsharp-ts-mode-20260411.1139
+    fsharp-ts-dotnet.el -> fsharp-ts-dotnet.el
+    fsharp-ts-eglot.el -> fsharp-ts-eglot.el
+    fsharp-ts-info.el -> fsharp-ts-info.el
+    fsharp-ts-lens.el -> fsharp-ts-lens.el
+    fsharp-ts-mode.el -> fsharp-ts-mode.el
+    fsharp-ts-repl.el -> fsharp-ts-repl.el
+Created fsharp-ts-mode-20260411.1139.tar containing:
+  fsharp-ts-mode-20260411.1139/
+  fsharp-ts-mode-20260411.1139/fsharp-ts-dotnet.el
+  fsharp-ts-mode-20260411.1139/fsharp-ts-eglot.el
+  fsharp-ts-mode-20260411.1139/fsharp-ts-info.el
+  fsharp-ts-mode-20260411.1139/fsharp-ts-lens.el
+  fsharp-ts-mode-20260411.1139/fsharp-ts-mode-pkg.el
+  fsharp-ts-mode-20260411.1139/fsharp-ts-mode.el
+  fsharp-ts-mode-20260411.1139/fsharp-ts-repl.el
+ ✓ Success:
+  2026-04-17T01:54:37+0000  fsharp-ts-mode-20260411.1139.entry
+  2026-04-17T01:54:37+0000  fsharp-ts-mode-20260411.1139.tar
+Built fsharp-ts-mode in 5.153s, finished at 2026-04-17T01:54:38+0000

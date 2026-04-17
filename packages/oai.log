@@ -1,0 +1,33 @@
+ • Building package oai (from github:Anoncheg1/emacs-oai)...
+Updating /mnt/store/melpa/working/oai/
+Checking out 07fa8d20647ac47b90ab778a9796934efd86c843
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/oai/
+  to /tmp/oai-FUV8PH/oai-20260416.2029
+    oai-async1.el -> oai-async1.el
+    oai-block-tags.el -> oai-block-tags.el
+    oai-block.el -> oai-block.el
+    oai-debug.el -> oai-debug.el
+    oai-optional.el -> oai-optional.el
+    oai-prompt.el -> oai-prompt.el
+    oai-restapi.el -> oai-restapi.el
+    oai-timers.el -> oai-timers.el
+    oai.el -> oai.el
+Created oai-20260416.2029.tar containing:
+  oai-20260416.2029/
+  oai-20260416.2029/oai-async1.el
+  oai-20260416.2029/oai-block-tags.el
+  oai-20260416.2029/oai-block.el
+  oai-20260416.2029/oai-debug.el
+  oai-20260416.2029/oai-optional.el
+  oai-20260416.2029/oai-pkg.el
+  oai-20260416.2029/oai-prompt.el
+  oai-20260416.2029/oai-restapi.el
+  oai-20260416.2029/oai-timers.el
+  oai-20260416.2029/oai.el
+ ✓ Success:
+  2026-04-16T20:29:28+0000  oai-20260414.2110.entry
+  2026-04-16T20:29:28+0000  oai-20260414.2110.tar
+  2026-04-16T23:26:02+0000  oai-20260416.2029.entry
+  2026-04-16T23:26:02+0000  oai-20260416.2029.tar
+Built oai in 4.730s, finished at 2026-04-16T23:26:03+0000

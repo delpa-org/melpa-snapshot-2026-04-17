@@ -1,0 +1,15 @@
+ • Building package presentation (from github:zonuexe/emacs-presentation-mode)...
+Updating /mnt/store/melpa/working/presentation/
+Checking out 5393ea474d76a9d529d27fb1d6185c015e34368c
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/presentation/
+  to /tmp/presentation-nadoW5/presentation-20260131.2112
+    presentation.el -> presentation.el
+Created presentation-20260131.2112.tar containing:
+  presentation-20260131.2112/
+  presentation-20260131.2112/presentation-pkg.el
+  presentation-20260131.2112/presentation.el
+ ✓ Success:
+  2026-04-16T23:37:29+0000  presentation-20260131.2112.entry
+  2026-04-16T23:37:29+0000  presentation-20260131.2112.tar
+Built presentation in 3.374s, finished at 2026-04-16T23:37:30+0000

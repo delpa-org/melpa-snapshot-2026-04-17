@@ -1,0 +1,15 @@
+ • Building package highlight-symbol (from github:nschum/highlight-symbol.el)...
+Updating /mnt/store/melpa/working/highlight-symbol/
+Checking out 7a789c779648c55b16e43278e51be5898c121b3a
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/highlight-symbol/
+  to /tmp/highlight-symbol-FrpO1u/highlight-symbol-20160102.2009
+    highlight-symbol.el -> highlight-symbol.el
+Created highlight-symbol-20160102.2009.tar containing:
+  highlight-symbol-20160102.2009/
+  highlight-symbol-20160102.2009/highlight-symbol-pkg.el
+  highlight-symbol-20160102.2009/highlight-symbol.el
+ ✓ Success:
+  2026-04-16T23:07:58+0000  highlight-symbol-20160102.2009.entry
+  2026-04-16T23:07:58+0000  highlight-symbol-20160102.2009.tar
+Built highlight-symbol in 3.731s, finished at 2026-04-16T23:07:59+0000

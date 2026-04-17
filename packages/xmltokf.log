@@ -1,0 +1,15 @@
+ • Building package xmltokf (from github:paddymcall/xmltokf.el)...
+Updating /mnt/store/melpa/working/xmltokf/
+Checking out b241550af98c7c367803d0fa34735c7aa0eb352c
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/xmltokf/
+  to /tmp/xmltokf-fI6ksu/xmltokf-20250126.656
+    xmltokf.el -> xmltokf.el
+Created xmltokf-20250126.656.tar containing:
+  xmltokf-20250126.656/
+  xmltokf-20250126.656/xmltokf-pkg.el
+  xmltokf-20250126.656/xmltokf.el
+ ✓ Success:
+  2026-04-16T23:59:57+0000  xmltokf-20250126.656.entry
+  2026-04-16T23:59:57+0000  xmltokf-20250126.656.tar
+Built xmltokf in 3.986s, finished at 2026-04-16T23:59:58+0000

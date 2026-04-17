@@ -1,0 +1,23 @@
+ • Building package pg (from github:emarsden/pg-el)...
+Updating /mnt/store/melpa/working/pg/
+Checking out 67f50311947a54913d91852ebd6880dbe68930bc
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/pg/
+  to /tmp/pg-FKAXWZ/pg-20260328.1624
+    pg-bm25.el -> pg-bm25.el
+    pg-geometry.el -> pg-geometry.el
+    pg-gis.el -> pg-gis.el
+    pg-lo.el -> pg-lo.el
+    pg.el -> pg.el
+Created pg-20260328.1624.tar containing:
+  pg-20260328.1624/
+  pg-20260328.1624/pg-bm25.el
+  pg-20260328.1624/pg-geometry.el
+  pg-20260328.1624/pg-gis.el
+  pg-20260328.1624/pg-lo.el
+  pg-20260328.1624/pg-pkg.el
+  pg-20260328.1624/pg.el
+ ✓ Success:
+  2026-04-16T23:35:20+0000  pg-20260328.1624.entry
+  2026-04-16T23:35:20+0000  pg-20260328.1624.tar
+Built pg in 5.415s, finished at 2026-04-16T23:35:21+0000

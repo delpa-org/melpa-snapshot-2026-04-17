@@ -1,0 +1,15 @@
+ • Building package replace-symbol (from github:bmastenbrook/replace-symbol-el)...
+Updating /mnt/store/melpa/working/replace-symbol/
+Checking out baf949e528aee1881f455f9c84e67718bedcb3f6
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/replace-symbol/
+  to /tmp/replace-symbol-VD57pK/replace-symbol-20160518.12
+    replace-symbol.el -> replace-symbol.el
+Created replace-symbol-20160518.12.tar containing:
+  replace-symbol-20160518.12/
+  replace-symbol-20160518.12/replace-symbol-pkg.el
+  replace-symbol-20160518.12/replace-symbol.el
+ ✓ Success:
+  2026-04-16T23:41:52+0000  replace-symbol-20160518.12.entry
+  2026-04-16T23:41:52+0000  replace-symbol-20160518.12.tar
+Built replace-symbol in 3.469s, finished at 2026-04-16T23:41:53+0000

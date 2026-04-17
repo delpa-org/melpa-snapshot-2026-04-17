@@ -1,0 +1,15 @@
+ • Building package git-timemachine (from codeberg:pidu/git-timemachine)...
+Updating /mnt/store/melpa/working/git-timemachine/
+Checking out d1346a76122595aeeb7ebb292765841c6cfd417b
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/git-timemachine/
+  to /tmp/git-timemachine-Whb8hX/git-timemachine-20250128.940
+    git-timemachine.el -> git-timemachine.el
+Created git-timemachine-20250128.940.tar containing:
+  git-timemachine-20250128.940/
+  git-timemachine-20250128.940/git-timemachine-pkg.el
+  git-timemachine-20250128.940/git-timemachine.el
+ ✓ Success:
+  2026-04-16T23:01:45+0000  git-timemachine-20250128.940.entry
+  2026-04-16T23:01:45+0000  git-timemachine-20250128.940.tar
+Built git-timemachine in 4.396s, finished at 2026-04-16T23:01:46+0000

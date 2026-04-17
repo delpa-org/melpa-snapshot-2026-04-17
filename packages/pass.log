@@ -1,0 +1,15 @@
+ • Building package pass (from github:NicolasPetton/pass)...
+Updating /mnt/store/melpa/working/pass/
+Checking out 143456809fd2dbece9f241f4361085e1de0b0e75
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/pass/
+  to /tmp/pass-IyGEgK/pass-20260214.2130
+    pass.el -> pass.el
+Created pass-20260214.2130.tar containing:
+  pass-20260214.2130/
+  pass-20260214.2130/pass-pkg.el
+  pass-20260214.2130/pass.el
+ ✓ Success:
+  2026-04-16T23:34:16+0000  pass-20260214.2130.entry
+  2026-04-16T23:34:15+0000  pass-20260214.2130.tar
+Built pass in 3.638s, finished at 2026-04-16T23:34:17+0000

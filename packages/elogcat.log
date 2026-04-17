@@ -1,0 +1,15 @@
+ • Building package elogcat (from github:youngker/elogcat.el)...
+Updating /mnt/store/melpa/working/elogcat/
+Checking out f2f19d7ab6b77b8fec55cb67524df629fe967891
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/elogcat/
+  to /tmp/elogcat-2RzIWV/elogcat-20230121.459
+    elogcat.el -> elogcat.el
+Created elogcat-20230121.459.tar containing:
+  elogcat-20230121.459/
+  elogcat-20230121.459/elogcat-pkg.el
+  elogcat-20230121.459/elogcat.el
+ ✓ Success:
+  2026-04-17T01:44:32+0000  elogcat-20230121.459.entry
+  2026-04-17T01:44:32+0000  elogcat-20230121.459.tar
+Built elogcat in 3.244s, finished at 2026-04-17T01:44:33+0000

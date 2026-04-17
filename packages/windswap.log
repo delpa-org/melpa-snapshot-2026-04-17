@@ -1,0 +1,15 @@
+ • Building package windswap (from github:purcell/windswap)...
+Updating /mnt/store/melpa/working/windswap/
+Checking out 1a334f6543e0a30c55ea1e6071e9732d948f9e4b
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/windswap/
+  to /tmp/windswap-OME4mf/windswap-20200722.411
+    windswap.el -> windswap.el
+Created windswap-20200722.411.tar containing:
+  windswap-20200722.411/
+  windswap-20200722.411/windswap-pkg.el
+  windswap-20200722.411/windswap.el
+ ✓ Success:
+  2026-04-16T23:58:59+0000  windswap-20200722.411.entry
+  2026-04-16T23:58:59+0000  windswap-20200722.411.tar
+Built windswap in 3.290s, finished at 2026-04-16T23:59:00+0000

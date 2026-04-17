@@ -1,0 +1,15 @@
+ • Building package project-rails (from github:harrybournis/project.el-rails)...
+Updating /mnt/store/melpa/working/project-rails/
+Checking out d066f984eb88c6d239d19adbf8025bcafe665d53
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/project-rails/
+  to /tmp/project-rails-EQiG8l/project-rails-20260415.1855
+    project-rails.el -> project-rails.el
+Created project-rails-20260415.1855.tar containing:
+  project-rails-20260415.1855/
+  project-rails-20260415.1855/project-rails-pkg.el
+  project-rails-20260415.1855/project-rails.el
+ ✓ Success:
+  2026-04-16T23:37:58+0000  project-rails-20260415.1855.entry
+  2026-04-16T23:37:58+0000  project-rails-20260415.1855.tar
+Built project-rails in 3.283s, finished at 2026-04-16T23:37:59+0000

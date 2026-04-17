@@ -1,0 +1,15 @@
+ • Building package edebug-x (from github:ScottyB/edebug-x)...
+Updating /mnt/store/melpa/working/edebug-x/
+Checking out a2c2c42553d3bcbd5ac11898554865acbed1bc46
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/edebug-x/
+  to /tmp/edebug-x-74pRHI/edebug-x-20130616.625
+    edebug-x.el -> edebug-x.el
+Created edebug-x-20130616.625.tar containing:
+  edebug-x-20130616.625/
+  edebug-x-20130616.625/edebug-x-pkg.el
+  edebug-x-20130616.625/edebug-x.el
+ ✓ Success:
+  2026-04-17T01:42:31+0000  edebug-x-20130616.625.entry
+  2026-04-17T01:42:31+0000  edebug-x-20130616.625.tar
+Built edebug-x in 5.202s, finished at 2026-04-17T01:42:33+0000

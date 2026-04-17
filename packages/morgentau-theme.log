@@ -1,0 +1,15 @@
+ • Building package morgentau-theme (from github:Melchizedek6809/morgentau-theme)...
+Updating /mnt/store/melpa/working/morgentau-theme/
+Checking out 2395b8af83fbec097ef747a23a67305159808efb
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/morgentau-theme/
+  to /tmp/morgentau-theme-Ju3ZSy/morgentau-theme-20260106.303
+    morgentau-theme.el -> morgentau-theme.el
+Created morgentau-theme-20260106.303.tar containing:
+  morgentau-theme-20260106.303/
+  morgentau-theme-20260106.303/morgentau-theme-pkg.el
+  morgentau-theme-20260106.303/morgentau-theme.el
+ ✓ Success:
+  2026-04-16T23:22:54+0000  morgentau-theme-20260106.303.entry
+  2026-04-16T23:22:54+0000  morgentau-theme-20260106.303.tar
+Built morgentau-theme in 3.336s, finished at 2026-04-16T23:22:55+0000

@@ -1,0 +1,15 @@
+ • Building package timeout (from github:karthink/timeout)...
+Updating /mnt/store/melpa/working/timeout/
+Checking out a5e661de4d3c1d5ac25c449011fe99059fc55920
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/timeout/
+  to /tmp/timeout-qg0WpO/timeout-20251210.758
+    timeout.el -> timeout.el
+Created timeout-20251210.758.tar containing:
+  timeout-20251210.758/
+  timeout-20251210.758/timeout-pkg.el
+  timeout-20251210.758/timeout.el
+ ✓ Success:
+  2026-04-16T23:52:35+0000  timeout-20251210.758.entry
+  2026-04-16T23:52:35+0000  timeout-20251210.758.tar
+Built timeout in 3.299s, finished at 2026-04-16T23:52:36+0000

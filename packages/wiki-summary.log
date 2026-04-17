@@ -1,0 +1,15 @@
+ • Building package wiki-summary (from github:jozefg/wiki-summary.el)...
+Updating /mnt/store/melpa/working/wiki-summary/
+Checking out fa41ab6e50b3b80e54148af9d4bac18fd0405000
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/wiki-summary/
+  to /tmp/wiki-summary-BP4CkQ/wiki-summary-20181010.1824
+    wiki-summary.el -> wiki-summary.el
+Created wiki-summary-20181010.1824.tar containing:
+  wiki-summary-20181010.1824/
+  wiki-summary-20181010.1824/wiki-summary-pkg.el
+  wiki-summary-20181010.1824/wiki-summary.el
+ ✓ Success:
+  2026-04-16T23:58:46+0000  wiki-summary-20181010.1824.entry
+  2026-04-16T23:58:46+0000  wiki-summary-20181010.1824.tar
+Built wiki-summary in 3.440s, finished at 2026-04-16T23:58:47+0000

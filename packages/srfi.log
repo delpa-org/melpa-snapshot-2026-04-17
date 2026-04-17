@@ -1,0 +1,17 @@
+ • Building package srfi (from github:srfi-explorations/emacs-srfi)...
+Updating /mnt/store/melpa/working/srfi/
+Checking out 272df3cae401da0853dc50344500b522f96a9286
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/srfi/
+  to /tmp/srfi-B8V0Ob/srfi-20260403.411
+    srfi-data.el -> srfi-data.el
+    srfi.el -> srfi.el
+Created srfi-20260403.411.tar containing:
+  srfi-20260403.411/
+  srfi-20260403.411/srfi-data.el
+  srfi-20260403.411/srfi-pkg.el
+  srfi-20260403.411/srfi.el
+ ✓ Success:
+  2026-04-16T23:48:37+0000  srfi-20260403.411.entry
+  2026-04-16T23:48:37+0000  srfi-20260403.411.tar
+Built srfi in 3.579s, finished at 2026-04-16T23:48:37+0000

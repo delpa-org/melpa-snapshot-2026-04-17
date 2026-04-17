@@ -1,0 +1,15 @@
+ • Building package vcomp (from github:tarsius/vcomp)...
+Updating /mnt/store/melpa/working/vcomp/
+Checking out 99831d234481a61488aca4b96b842b63a79c732a
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/vcomp/
+  to /tmp/vcomp-m4bRLx/vcomp-20240302.2255
+    vcomp.el -> vcomp.el
+Created vcomp-20240302.2255.tar containing:
+  vcomp-20240302.2255/
+  vcomp-20240302.2255/vcomp-pkg.el
+  vcomp-20240302.2255/vcomp.el
+ ✓ Success:
+  2026-04-16T23:56:12+0000  vcomp-20240302.2255.entry
+  2026-04-16T23:56:12+0000  vcomp-20240302.2255.tar
+Built vcomp in 3.180s, finished at 2026-04-16T23:56:13+0000

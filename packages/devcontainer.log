@@ -1,0 +1,19 @@
+ • Building package devcontainer (from github:johannes-mueller/devcontainer.el)...
+Updating /mnt/store/melpa/working/devcontainer/
+Checking out 5758aece4911a1d5f93f6c4fb2f50491021ebf40
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/devcontainer/
+  to /tmp/devcontainer-rjGkVJ/devcontainer-20260313.1842
+    devcontainer.el -> devcontainer.el
+    devcontainer.texi -> devcontainer.texi
+Generating devcontainer.info
+Created devcontainer-20260313.1842.tar containing:
+  devcontainer-20260313.1842/
+  devcontainer-20260313.1842/devcontainer-pkg.el
+  devcontainer-20260313.1842/devcontainer.el
+  devcontainer-20260313.1842/devcontainer.info
+  devcontainer-20260313.1842/dir
+ ✓ Success:
+  2026-04-17T01:38:56+0000  devcontainer-20260313.1842.entry
+  2026-04-17T01:38:56+0000  devcontainer-20260313.1842.tar
+Built devcontainer in 4.908s, finished at 2026-04-17T01:38:57+0000

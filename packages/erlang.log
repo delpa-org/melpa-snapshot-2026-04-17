@@ -1,0 +1,29 @@
+ • Building package erlang (from github:erlang/otp)...
+Updating /mnt/store/melpa/working/erlang/
+Checking out d0083117f9b847a7473eda1c5457a81170b1b586
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/erlang/
+  to /tmp/erlang-3eQfo5/erlang-20260407.1222
+  ! lib/tools/emacs/erlang-edoc.el -> erlang-edoc.el
+  ! lib/tools/emacs/erlang-eunit.el -> erlang-eunit.el
+  ! lib/tools/emacs/erlang-flymake.el -> erlang-flymake.el
+  ! lib/tools/emacs/erlang-skels.el -> erlang-skels.el
+  ! lib/tools/emacs/erlang-start.el -> erlang-start.el
+  ! lib/tools/emacs/erlang-test.el -> erlang-test.el
+  ! lib/tools/emacs/erlang.el -> erlang.el
+  ! lib/tools/emacs/erldoc.el -> erldoc.el
+Created erlang-20260407.1222.tar containing:
+  erlang-20260407.1222/
+  erlang-20260407.1222/erlang-edoc.el
+  erlang-20260407.1222/erlang-eunit.el
+  erlang-20260407.1222/erlang-flymake.el
+  erlang-20260407.1222/erlang-pkg.el
+  erlang-20260407.1222/erlang-skels.el
+  erlang-20260407.1222/erlang-start.el
+  erlang-20260407.1222/erlang-test.el
+  erlang-20260407.1222/erlang.el
+  erlang-20260407.1222/erldoc.el
+ ✓ Success:
+  2026-04-17T01:46:20+0000  erlang-20260407.1222.entry
+  2026-04-17T01:46:20+0000  erlang-20260407.1222.tar
+Built erlang in 13.694s, finished at 2026-04-17T01:46:21+0000

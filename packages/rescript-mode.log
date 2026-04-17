@@ -1,0 +1,19 @@
+ • Building package rescript-mode (from github:jjlee/rescript-mode)...
+Updating /mnt/store/melpa/working/rescript-mode/
+Checking out f19e2638b6b34d323096597464f422d9e2ad795f
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/rescript-mode/
+  to /tmp/rescript-mode-rSq8fo/rescript-mode-20260405.1650
+    rescript-indent.el -> rescript-indent.el
+    rescript-mode.el -> rescript-mode.el
+    rescript-ts-mode.el -> rescript-ts-mode.el
+Created rescript-mode-20260405.1650.tar containing:
+  rescript-mode-20260405.1650/
+  rescript-mode-20260405.1650/rescript-indent.el
+  rescript-mode-20260405.1650/rescript-mode-pkg.el
+  rescript-mode-20260405.1650/rescript-mode.el
+  rescript-mode-20260405.1650/rescript-ts-mode.el
+ ✓ Success:
+  2026-04-16T23:42:00+0000  rescript-mode-20260405.1650.entry
+  2026-04-16T23:42:00+0000  rescript-mode-20260405.1650.tar
+Built rescript-mode in 3.880s, finished at 2026-04-16T23:42:01+0000

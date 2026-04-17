@@ -1,0 +1,15 @@
+ • Building package winum (from github:deb0ch/emacs-winum)...
+Updating /mnt/store/melpa/working/winum/
+Checking out 098249c65042ee0308b8236d1ee838c8da8fdf25
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/winum/
+  to /tmp/winum-fzrxaJ/winum-20190911.1607
+    winum.el -> winum.el
+Created winum-20190911.1607.tar containing:
+  winum-20190911.1607/
+  winum-20190911.1607/winum-pkg.el
+  winum-20190911.1607/winum.el
+ ✓ Success:
+  2026-04-16T23:59:06+0000  winum-20190911.1607.entry
+  2026-04-16T23:59:06+0000  winum-20190911.1607.tar
+Built winum in 4.075s, finished at 2026-04-16T23:59:07+0000

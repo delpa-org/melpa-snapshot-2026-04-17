@@ -1,0 +1,15 @@
+ • Building package empv (from github:isamert/empv.el)...
+Updating /mnt/store/melpa/working/empv/
+Checking out 61cc54f8a506b708285a3f7a3fb299616d0fab02
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/empv/
+  to /tmp/empv-ZRGJFh/empv-20260411.207
+    empv.el -> empv.el
+Created empv-20260411.207.tar containing:
+  empv-20260411.207/
+  empv-20260411.207/empv-pkg.el
+  empv-20260411.207/empv.el
+ ✓ Success:
+  2026-04-17T01:45:25+0000  empv-20260411.207.entry
+  2026-04-17T01:45:25+0000  empv-20260411.207.tar
+Built empv in 3.881s, finished at 2026-04-17T01:45:26+0000

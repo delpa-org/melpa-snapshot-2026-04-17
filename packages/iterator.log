@@ -1,0 +1,15 @@
+ • Building package iterator (from github:thierryvolpiatto/iterator)...
+Updating /mnt/store/melpa/working/iterator/
+Checking out 9cbe0d1153ce03d11c75f1d2b010091092b476ea
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/iterator/
+  to /tmp/iterator-geXiKH/iterator-20250504.1720
+    iterator.el -> iterator.el
+Created iterator-20250504.1720.tar containing:
+  iterator-20250504.1720/
+  iterator-20250504.1720/iterator-pkg.el
+  iterator-20250504.1720/iterator.el
+ ✓ Success:
+  2026-04-16T23:11:33+0000  iterator-20250504.1720.entry
+  2026-04-16T23:11:33+0000  iterator-20250504.1720.tar
+Built iterator in 3.367s, finished at 2026-04-16T23:11:35+0000

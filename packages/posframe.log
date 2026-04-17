@@ -1,0 +1,17 @@
+ • Building package posframe (from github:tumashu/posframe)...
+Updating /mnt/store/melpa/working/posframe/
+Checking out 02592d165b4ce5552fae6cd8004325f97431f01a
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/posframe/
+  to /tmp/posframe-w1tgEE/posframe-20260415.14
+    posframe-benchmark.el -> posframe-benchmark.el
+    posframe.el -> posframe.el
+Created posframe-20260415.14.tar containing:
+  posframe-20260415.14/
+  posframe-20260415.14/posframe-benchmark.el
+  posframe-20260415.14/posframe-pkg.el
+  posframe-20260415.14/posframe.el
+ ✓ Success:
+  2026-04-16T23:37:15+0000  posframe-20260415.14.entry
+  2026-04-16T23:37:15+0000  posframe-20260415.14.tar
+Built posframe in 4.162s, finished at 2026-04-16T23:37:16+0000

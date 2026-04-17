@@ -1,0 +1,15 @@
+ • Building package kotlin-ts-mode (from gitlab:bricka/emacs-kotlin-ts-mode)...
+Updating /mnt/store/melpa/working/kotlin-ts-mode/
+Checking out 136d8d1fd3158fc5558aff866041c1935b574588
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/kotlin-ts-mode/
+  to /tmp/kotlin-ts-mode-b8jg0S/kotlin-ts-mode-20260326.930
+    kotlin-ts-mode.el -> kotlin-ts-mode.el
+Created kotlin-ts-mode-20260326.930.tar containing:
+  kotlin-ts-mode-20260326.930/
+  kotlin-ts-mode-20260326.930/kotlin-ts-mode-pkg.el
+  kotlin-ts-mode-20260326.930/kotlin-ts-mode.el
+ ✓ Success:
+  2026-04-16T23:14:47+0000  kotlin-ts-mode-20260326.930.entry
+  2026-04-16T23:14:47+0000  kotlin-ts-mode-20260326.930.tar
+Built kotlin-ts-mode in 3.495s, finished at 2026-04-16T23:14:48+0000

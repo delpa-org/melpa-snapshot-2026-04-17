@@ -1,0 +1,17 @@
+ • Building package quelpa (from github:quelpa/quelpa)...
+Updating /mnt/store/melpa/working/quelpa/
+Checking out cf01224edd82920a0fb8a90568d2e14347354fc8
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/quelpa/
+  to /tmp/quelpa-zO8Pg8/quelpa-20250113.1906
+    bootstrap.el -> bootstrap.el
+    quelpa.el -> quelpa.el
+Created quelpa-20250113.1906.tar containing:
+  quelpa-20250113.1906/
+  quelpa-20250113.1906/bootstrap.el
+  quelpa-20250113.1906/quelpa-pkg.el
+  quelpa-20250113.1906/quelpa.el
+ ✓ Success:
+  2026-04-16T23:40:09+0000  quelpa-20250113.1906.entry
+  2026-04-16T23:40:09+0000  quelpa-20250113.1906.tar
+Built quelpa in 4.456s, finished at 2026-04-16T23:40:11+0000

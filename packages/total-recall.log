@@ -1,0 +1,15 @@
+ • Building package total-recall (from github:phf-1/total-recall)...
+Updating /mnt/store/melpa/working/total-recall/
+Checking out dba59b6f10829d5a3373f1ad6fc4b4a73134180b
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/total-recall/
+  to /tmp/total-recall-x5G4m0/total-recall-20250622.1434
+    total-recall.el -> total-recall.el
+Created total-recall-20250622.1434.tar containing:
+  total-recall-20250622.1434/
+  total-recall-20250622.1434/total-recall-pkg.el
+  total-recall-20250622.1434/total-recall.el
+ ✓ Success:
+  2026-04-16T23:53:22+0000  total-recall-20250622.1434.entry
+  2026-04-16T23:53:22+0000  total-recall-20250622.1434.tar
+Built total-recall in 3.612s, finished at 2026-04-16T23:53:23+0000

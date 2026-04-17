@@ -1,0 +1,19 @@
+ • Building package boa-ide (from github:boalang/syntax-highlight)...
+Updating /mnt/store/melpa/working/boa-ide/
+Checking out e1f960ada937be747ea2ec302bea155092e5c06b
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/boa-ide/
+  to /tmp/boa-ide-ed8Amv/boa-ide-20230813.2036
+    boa-ide-sc.el -> boa-ide-sc.el
+    boa-ide.el -> boa-ide.el
+    boa-ide-study-config.el -> boa-ide-study-config.el
+Created boa-ide-20230813.2036.tar containing:
+  boa-ide-20230813.2036/
+  boa-ide-20230813.2036/boa-ide-pkg.el
+  boa-ide-20230813.2036/boa-ide-sc.el
+  boa-ide-20230813.2036/boa-ide-study-config.el
+  boa-ide-20230813.2036/boa-ide.el
+ ✓ Success:
+  2026-04-17T01:28:51+0000  boa-ide-20230813.2036.entry
+  2026-04-17T01:28:51+0000  boa-ide-20230813.2036.tar
+Built boa-ide in 3.064s, finished at 2026-04-17T01:28:52+0000

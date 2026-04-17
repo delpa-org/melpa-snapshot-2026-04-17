@@ -1,0 +1,19 @@
+ • Building package dialog-mode (from sourcehut:mew/dialog-mode)...
+Updating /mnt/store/melpa/working/dialog-mode/
+Checking out 7a14cb400ec46a4f0d9df5270866592d3529986d
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/dialog-mode/
+  to /tmp/dialog-mode-Spm9gN/dialog-mode-20260406.1841
+  ! doc/dialog-mode.texi -> dialog-mode.texi
+    dialog-mode.el -> dialog-mode.el
+Generating dialog-mode.info
+Created dialog-mode-20260406.1841.tar containing:
+  dialog-mode-20260406.1841/
+  dialog-mode-20260406.1841/dialog-mode-pkg.el
+  dialog-mode-20260406.1841/dialog-mode.el
+  dialog-mode-20260406.1841/dialog-mode.info
+  dialog-mode-20260406.1841/dir
+ ✓ Success:
+  2026-04-17T01:39:04+0000  dialog-mode-20260406.1841.entry
+  2026-04-17T01:39:04+0000  dialog-mode-20260406.1841.tar
+Built dialog-mode in 7.180s, finished at 2026-04-17T01:39:05+0000

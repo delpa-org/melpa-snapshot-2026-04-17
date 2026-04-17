@@ -1,0 +1,13 @@
+ • Building package ghub (from github:magit/ghub)...
+Updating /mnt/store/melpa/working/ghub/
+Checking out 1fb0fba075cb8b80f9819c874be584dffce50b51
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/ghub/
+  to /tmp/ghub-J6tPEw/ghub-20260401.1239
+  ! lisp/ghub-graphql.el -> ghub-graphql.el
+  ! lisp/ghub-legacy.el -> ghub-legacy.el
+  ! lisp/ghub.el -> ghub.el
+  ! lisp/gsexp.el -> gsexp.el
+  ! docs/ghub.texi -> ghub.texi
+    .dir-locals.el -> .dir-locals.el
+Generating ghub.info

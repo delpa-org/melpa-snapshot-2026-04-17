@@ -1,0 +1,15 @@
+ • Building package qrencode (from github:ruediger/qrencode-el)...
+Updating /mnt/store/melpa/working/qrencode/
+Checking out 023c61309e8f9e7b27fd28fe4d71a2217b2f3f9d
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/qrencode/
+  to /tmp/qrencode-XSAd2J/qrencode-20260109.2234
+    qrencode.el -> qrencode.el
+Created qrencode-20260109.2234.tar containing:
+  qrencode-20260109.2234/
+  qrencode-20260109.2234/qrencode-pkg.el
+  qrencode-20260109.2234/qrencode.el
+ ✓ Success:
+  2026-04-16T23:40:02+0000  qrencode-20260109.2234.entry
+  2026-04-16T23:40:01+0000  qrencode-20260109.2234.tar
+Built qrencode in 4.620s, finished at 2026-04-16T23:40:03+0000
